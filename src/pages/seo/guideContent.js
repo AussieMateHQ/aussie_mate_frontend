@@ -273,7 +273,7 @@ export const GUIDE_PAGES = [
       },
       {
         q: 'Which areas does Aussie Mate cover?',
-        a: 'Aussie Mate focuses on Brisbane and the surrounding areas, including Ipswich, Logan, Moreton Bay and Redlands.',
+        a: 'Aussie Mate focuses on Brisbane and nearby areas. Enter your suburb when you post a job.',
       },
       {
         q: 'Can I use the mobile app?',
@@ -314,7 +314,7 @@ export const GUIDE_PAGES = [
       {
         title: 'Local Brisbane cleaners',
         items: [
-          'Cleaners work in Brisbane and nearby areas such as Ipswich, Logan, Moreton Bay and Redlands.',
+          'Cleaners work in Brisbane and nearby areas.',
           'Bond cleaning, house cleaning, deep cleaning, oven and window cleaning, and office cleaning.',
           'Cleaners see jobs in their area, so you hear from people who work near you.',
         ],
