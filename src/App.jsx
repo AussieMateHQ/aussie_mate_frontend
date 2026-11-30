@@ -25,6 +25,7 @@ const PrivacyPolicyPage = React.lazy(() => import('./pages/legal/PrivacyPolicyPa
 const TermsPage = React.lazy(() => import('./pages/legal/TermsPage'))
 const ServicesPage = React.lazy(() => import('./pages/ServicesPage'))
 const OpenAppPage = React.lazy(() => import('./pages/OpenAppPage'))
+const AgentsPage = React.lazy(() => import('./pages/AgentsPage'))
 const ServiceLandingPage = React.lazy(() => import('./pages/seo/ServiceLandingPage'))
 const GuidePage = React.lazy(() => import('./pages/seo/GuidePage'))
 import { SERVICE_PAGES } from './pages/seo/serviceContent'
@@ -68,6 +69,7 @@ function AppContent() {
           <Route path="/home" element={<HomePage />} />
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/open-app" element={<OpenAppPage />} />
+          <Route path="/agents" element={<AgentsPage />} />
           {/* Brisbane service pages (SEO) */}
           {SERVICE_PAGES.map((p) => (
             <Route key={p.slug} path={`/${p.slug}`} element={<ServiceLandingPage slug={p.slug} />} />
