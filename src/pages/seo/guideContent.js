@@ -11,7 +11,10 @@ export const GUIDE_PAGES = [
     updated: '2026-11-25',
     crumb: 'Checklist',
     cta: 'Post your end of lease clean and local Brisbane cleaners will get back to you.',
-    moreGuides: [{ slug: 'end-of-lease-cleaning-guide-qld', label: 'End of lease cleaning guide for Queensland renters' }],
+    moreGuides: [
+      { slug: 'end-of-lease-cleaning-guide-qld', label: 'End of lease cleaning guide for Queensland renters' },
+      { slug: 'bond-cleaning-cost-brisbane', label: 'What affects the cost of a bond clean in Brisbane' },
+    ],
     note:
       'This is a general guide, not legal advice. Your tenancy agreement and your property manager or landlord set the exact requirements. The Residential Tenancies Authority (rta.qld.gov.au) explains the bond refund process in Queensland.',
     sections: [
@@ -93,6 +96,82 @@ export const GUIDE_PAGES = [
       {
         q: 'How do I get quotes from Brisbane cleaners?',
         a: 'Post your job on Aussie Mate with your suburb, the size of the property and your handover date. Local cleaners send quotes, and you can chat with them before you book.',
+      },
+    ],
+    related: ['bond-cleaning-brisbane', 'house-cleaning-brisbane'],
+  },
+  {
+    slug: 'bond-cleaning-cost-brisbane',
+    title: 'How Much Does a Bond Clean Cost in Brisbane? What Affects the Price | Aussie Mate',
+    description:
+      'What affects the cost of a bond clean in Brisbane, what to ask each cleaner, and how to compare quotes fairly before you book an end of lease clean.',
+    h1: 'How much does a bond clean cost in Brisbane?',
+    intro:
+      'There is no single price for a bond clean. Cleaners quote based on the property and the job, so two quotes can look very different. This guide explains what changes the price and how to compare quotes fairly. Ready to compare? Post your end of lease clean on Aussie Mate and local Brisbane cleaners send you quotes.',
+    updated: '2026-11-30',
+    crumb: 'Bond clean cost',
+    cta: 'Post your end of lease clean and compare quotes from local Brisbane cleaners.',
+    moreGuides: [
+      { slug: 'bond-cleaning-checklist-brisbane', label: 'Bond cleaning checklist for Brisbane renters' },
+      { slug: 'end-of-lease-cleaning-guide-qld', label: 'End of lease cleaning guide for Queensland renters' },
+      { slug: 'how-aussie-mate-works', label: 'How Aussie Mate works' },
+    ],
+    note:
+      'This guide does not quote prices. Each cleaner sets their own price, and the quotes you receive on Aussie Mate come from the cleaners. Your tenancy agreement and your property manager set the exact cleaning requirements.',
+    sections: [
+      {
+        title: 'What changes the price of a bond clean',
+        items: [
+          'The size of the property: the number of bedrooms and bathrooms, and whether it is a unit, townhouse or house.',
+          'The condition of the property: a home that was cleaned regularly is quicker than one that needs a deep clean.',
+          'Extras: oven, rangehood, windows and tracks, balcony, garage, walls and blinds.',
+          'Carpet cleaning: often a separate job. Some tenancy agreements require it.',
+          'Your handover date: weekends and the end of the month are busy, so book early.',
+          'Access: stairs, parking and how soon the cleaner can get in.',
+        ],
+      },
+      {
+        title: 'What to put in your job so quotes are easy to compare',
+        items: [
+          'Your suburb and the type of property.',
+          'The number of bedrooms and bathrooms.',
+          'The extras you need, such as the oven, windows or carpet.',
+          'Your handover date and the time of your final inspection.',
+          'Anything your property manager listed in their cleaning checklist.',
+        ],
+      },
+    ],
+    oftenMissedTitle: 'Questions to ask every cleaner',
+    oftenMissed: [
+      'What exactly does your quote include?',
+      'Are the oven, windows, tracks and carpet included or extra?',
+      'Is the price fixed, or can it change on the day?',
+      'What happens if the property manager finds something missed after the clean?',
+      'Do you have photos or reviews from other bond cleans?',
+    ],
+    timelineTitle: 'How to compare quotes in four steps',
+    timeline: [
+      'Post the same job details so every cleaner quotes for the same work.',
+      'Put the quotes side by side and check what each one includes, not only the number.',
+      'Read the cleaner\'s ratings and reviews, and chat to ask your questions.',
+      'Book the cleaner you feel confident about, then keep your photos and messages for your records.',
+    ],
+    faqs: [
+      {
+        q: 'How much does a bond clean cost in Brisbane?',
+        a: 'It depends on the size and condition of the property and the extras you need. The easiest way to find out is to post your job and compare quotes from local cleaners.',
+      },
+      {
+        q: 'Is the cheapest quote the best one?',
+        a: 'Not always. Check what is included, read the reviews and ask questions. A quote that leaves out the oven or windows may cost more once you add them.',
+      },
+      {
+        q: 'Is carpet cleaning part of a bond clean?',
+        a: 'Often it is a separate job. Check your tenancy agreement and list carpet cleaning in your job if you need it.',
+      },
+      {
+        q: 'How early should I book a bond clean?',
+        a: 'About a week or more before handover is a good plan. Weekends and the end of the month fill up first.',
       },
     ],
     related: ['bond-cleaning-brisbane', 'house-cleaning-brisbane'],
