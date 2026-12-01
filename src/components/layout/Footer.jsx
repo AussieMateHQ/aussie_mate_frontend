@@ -76,6 +76,15 @@ const Footer = () => {
               <li><p>Handyman</p></li>
               <li><p>Pet sitting</p></li>
             </ul>
+
+            <h4 className="text-xs font-bold text-gray-400 uppercase tracking-widest mt-10 mb-6">Guides</h4>
+            <ul className="space-y-4">
+              <li><Link to="/bond-cleaning-cost-brisbane" className="hover:text-blue-600 transition-colors">Bond clean cost</Link></li>
+              <li><Link to="/bond-cleaning-checklist-brisbane" className="hover:text-blue-600 transition-colors">Bond cleaning checklist</Link></li>
+              <li><Link to="/end-of-lease-cleaning-guide-qld" className="hover:text-blue-600 transition-colors">End of lease guide</Link></li>
+              <li><Link to="/commercial-cleaning-cost-brisbane" className="hover:text-blue-600 transition-colors">Commercial cleaning cost</Link></li>
+              <li><Link to="/office-cleaning-cost-brisbane" className="hover:text-blue-600 transition-colors">Office cleaning cost</Link></li>
+            </ul>
           </div>
         </div>
 
