@@ -631,6 +631,82 @@ export const GUIDE_PAGES = [
     ],
     related: ['bond-cleaning-brisbane', 'house-cleaning-brisbane'],
   },
+  {
+    slug: 'commercial-cleaning-cost-brisbane',
+    title: 'How Much Does Commercial Cleaning Cost in Brisbane? What Affects the Price | Aussie Mate',
+    description:
+      'What affects the cost of commercial and office cleaning in Brisbane, how to write a scope of work, and how to compare quotes from local cleaners fairly.',
+    h1: 'How much does commercial cleaning cost in Brisbane?',
+    intro:
+      'There is no single price for commercial cleaning. Cleaners quote for your premises, your schedule and the tasks you need, so two quotes can look very different. This guide explains what changes the price and how to compare quotes fairly. Ready to compare? Post your job on Aussie Mate and local Brisbane cleaners send you quotes.',
+    updated: '2026-12-01',
+    crumb: 'Commercial cleaning cost',
+    crumbParent: { to: '/commercial-cleaning-brisbane', label: 'Commercial cleaning' },
+    cta: 'Post your commercial cleaning job and compare quotes from local Brisbane cleaners.',
+    moreGuides: [
+      { slug: 'how-aussie-mate-works', label: 'How Aussie Mate works' },
+      { slug: 'customer-safety-and-trust', label: 'Customer safety and trust' },
+    ],
+    note:
+      'This guide does not quote prices. Each cleaner sets their own price, and the quotes you receive on Aussie Mate come from the cleaners. Check what each quote includes before you book.',
+    sections: [
+      {
+        title: 'What changes the price of commercial cleaning',
+        items: [
+          'The floor area and the type of flooring, such as carpet, tiles or polished concrete.',
+          'How often you need the clean: daily, a few times a week, weekly or one-off.',
+          'The time of day: before opening, after hours or on weekends.',
+          'The number of toilets, kitchenettes and high-touch areas.',
+          'Extras such as window cleaning, carpet cleaning or waste handling.',
+          'Access: keys, alarms, security codes and parking.',
+        ],
+      },
+      {
+        title: 'How to write a scope of work',
+        items: [
+          'List each task and how often it is done, for example bins daily and floors twice a week.',
+          'Say which areas are included, such as reception, meeting rooms, kitchen and toilets.',
+          'State who provides supplies and consumables, such as soap and toilet paper.',
+          'Add your preferred days and times, and how the cleaner gets in.',
+          'Post the same scope for every quote, so you compare like with like.',
+        ],
+      },
+    ],
+    oftenMissedTitle: 'Questions to ask every cleaner',
+    oftenMissed: [
+      'What exactly does your quote include, and what is extra?',
+      'Is the price per visit, per week or per month?',
+      'Can you work to my preferred days and times?',
+      'How do you handle keys, alarms and access?',
+      'What happens if something is missed? Who do I contact?',
+    ],
+    timelineTitle: 'How to compare quotes in four steps',
+    timeline: [
+      'Post your premises type, size, schedule and task list in one job.',
+      'Put the quotes side by side and check the scope in each, not only the number.',
+      'Read the cleaner\'s ratings and reviews, and chat to ask your questions.',
+      'Start with a trial period, then adjust the scope after a few visits.',
+    ],
+    faqs: [
+      {
+        q: 'How much does commercial cleaning cost in Brisbane?',
+        a: 'It depends on the size of the premises, how often you need the clean and the tasks involved. The easiest way to find out is to post your job and compare quotes from local cleaners.',
+      },
+      {
+        q: 'Is the cheapest quote the best one?',
+        a: 'Not always. Check that each quote covers the same tasks and times, read the reviews and ask questions before you decide.',
+      },
+      {
+        q: 'Can I get a quote for a one-off clean?',
+        a: 'Yes. A one-off clean before a new lease, an inspection or an event works the same way as a regular job.',
+      },
+      {
+        q: 'Can the cleaning happen after business hours?',
+        a: 'You can state your preferred times in the job. Each cleaner tells you in their quote whether they can work to them.',
+      },
+    ],
+    related: ['commercial-cleaning-brisbane', 'office-cleaning-brisbane'],
+  },
 ]
 
 export const getGuidePage = (slug) => GUIDE_PAGES.find((p) => p.slug === slug)

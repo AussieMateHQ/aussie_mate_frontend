@@ -164,6 +164,7 @@ export const SERVICE_PAGES = [
         a: 'Yes. A one-off clean before a new lease, an inspection or an event works the same way as a regular job.',
       },
     ],
+    guide: { slug: 'commercial-cleaning-cost-brisbane', label: 'Read what affects the cost of commercial cleaning in Brisbane' },
     related: ['office-cleaning-brisbane', 'bond-cleaning-brisbane'],
   },
   {
