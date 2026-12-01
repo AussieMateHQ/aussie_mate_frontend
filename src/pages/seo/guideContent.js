@@ -644,6 +644,7 @@ export const GUIDE_PAGES = [
     crumbParent: { to: '/commercial-cleaning-brisbane', label: 'Commercial cleaning' },
     cta: 'Post your commercial cleaning job and compare quotes from local Brisbane cleaners.',
     moreGuides: [
+      { slug: 'office-cleaning-cost-brisbane', label: 'What affects the cost of office cleaning in Brisbane' },
       { slug: 'how-aussie-mate-works', label: 'How Aussie Mate works' },
       { slug: 'customer-safety-and-trust', label: 'Customer safety and trust' },
     ],
@@ -706,6 +707,82 @@ export const GUIDE_PAGES = [
       },
     ],
     related: ['commercial-cleaning-brisbane', 'office-cleaning-brisbane'],
+  },
+  {
+    slug: 'office-cleaning-cost-brisbane',
+    title: 'How Much Does Office Cleaning Cost in Brisbane? What Affects the Price | Aussie Mate',
+    description:
+      'What affects the cost of office cleaning in Brisbane, what to include in your brief, and how to compare quotes from local office cleaners fairly.',
+    h1: 'How much does office cleaning cost in Brisbane?',
+    intro:
+      'There is no single price for office cleaning. Cleaners quote for your space, your schedule and the tasks you need, so two quotes can look very different. This guide explains what changes the price and how to compare quotes fairly. Ready to compare? Post your office cleaning job on Aussie Mate and local Brisbane cleaners send you quotes.',
+    updated: '2026-12-01',
+    crumb: 'Office cleaning cost',
+    crumbParent: { to: '/office-cleaning-brisbane', label: 'Office cleaning' },
+    cta: 'Post your office cleaning job and compare quotes from local Brisbane cleaners.',
+    moreGuides: [
+      { slug: 'commercial-cleaning-cost-brisbane', label: 'What affects the cost of commercial cleaning in Brisbane' },
+      { slug: 'how-aussie-mate-works', label: 'How Aussie Mate works' },
+    ],
+    note:
+      'This guide does not quote prices. Each cleaner sets their own price, and the quotes you receive on Aussie Mate come from the cleaners. Check what each quote includes before you book.',
+    sections: [
+      {
+        title: 'What changes the price of office cleaning',
+        items: [
+          'The size of the office and the number of desks, meeting rooms and floors.',
+          'How often you want the clean: daily, a few times a week, weekly or monthly.',
+          'Before or after working hours, and weekends.',
+          'The number of bathrooms and kitchen areas.',
+          'Extras such as carpet cleaning, internal windows or a one-off deep clean.',
+          'Access: keys, security codes, alarms and parking.',
+        ],
+      },
+      {
+        title: 'What to put in your brief',
+        items: [
+          'A list of tasks and how often each is done, such as bins daily and kitchen three times a week.',
+          'The areas included: reception, desks, meeting rooms, kitchen and bathrooms.',
+          'Who supplies consumables such as soap, paper towels and toilet paper.',
+          'Your preferred days and times, and how the cleaner gets in.',
+          'Post the same brief for every quote, so you compare like with like.',
+        ],
+      },
+    ],
+    oftenMissedTitle: 'Questions to ask every cleaner',
+    oftenMissed: [
+      'What exactly does your quote include, and what costs extra?',
+      'Is the price per visit, per week or per month?',
+      'Can you work to my days and times?',
+      'How do you handle keys, alarms and security codes?',
+      'Who do I contact if something is missed?',
+    ],
+    timelineTitle: 'How to compare quotes in four steps',
+    timeline: [
+      'Post your office size, schedule and task list in one job.',
+      'Put the quotes side by side and check the scope in each, not only the number.',
+      'Read the cleaner\'s ratings and reviews, and chat to ask your questions.',
+      'Start with a trial period, then adjust the tasks and times after a few visits.',
+    ],
+    faqs: [
+      {
+        q: 'How much does office cleaning cost in Brisbane?',
+        a: 'It depends on the size of the office, how often you need it and the tasks involved. The easiest way to find out is to post your job and compare quotes from local cleaners.',
+      },
+      {
+        q: 'Is the cheapest quote the best one?',
+        a: 'Not always. Check that each quote covers the same tasks and times, read the reviews and ask questions before you decide.',
+      },
+      {
+        q: 'Can I get a quote for a smaller office or a few hours a week?',
+        a: 'Yes. State the size and the days you need in the job, and cleaners quote for that schedule.',
+      },
+      {
+        q: 'Who provides the cleaning supplies?',
+        a: 'Agree this in the chat before you book. Some cleaners bring their own supplies, and for others you provide the consumables.',
+      },
+    ],
+    related: ['office-cleaning-brisbane', 'commercial-cleaning-brisbane'],
   },
 ]
 

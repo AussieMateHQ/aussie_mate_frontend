@@ -237,6 +237,7 @@ export const SERVICE_PAGES = [
         a: 'Yes. Mention it in the job description, for example before a move, an inspection or a new team starting.',
       },
     ],
+    guide: { slug: 'office-cleaning-cost-brisbane', label: 'Read what affects the cost of office cleaning in Brisbane' },
     related: ['commercial-cleaning-brisbane', 'house-cleaning-brisbane'],
   },
 ]
