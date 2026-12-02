@@ -8,7 +8,7 @@ export const SERVICE_PAGES = [
   {
     slug: 'house-cleaning-brisbane',
     shortName: 'House cleaning',
-    title: 'House Cleaning Brisbane | Get Quotes from Local Cleaners | Aussie Mate',
+    title: 'House Cleaning Brisbane | Local Quotes | Aussie Mate',
     description:
       'Post your house cleaning job on Aussie Mate and compare quotes from local Brisbane cleaners. One-off, weekly or fortnightly cleans.',
     h1: 'House cleaning in Brisbane',
