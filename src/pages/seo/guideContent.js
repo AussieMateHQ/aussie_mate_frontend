@@ -2,7 +2,7 @@
 export const GUIDE_PAGES = [
   {
     slug: 'bond-cleaning-checklist-brisbane',
-    title: 'Bond Cleaning Checklist Brisbane | End of Lease Cleaning Checklist | Aussie Mate',
+    title: 'Bond Cleaning Checklist Brisbane | Aussie Mate',
     description:
       'A room-by-room end of lease cleaning checklist for Brisbane renters. See what to clean, what agents often check, and how to get quotes from local cleaners.',
     h1: 'Bond cleaning checklist for Brisbane renters',
@@ -102,7 +102,7 @@ export const GUIDE_PAGES = [
   },
   {
     slug: 'bond-cleaning-cost-brisbane',
-    title: 'How Much Does a Bond Clean Cost in Brisbane? What Affects the Price | Aussie Mate',
+    title: 'Bond Clean Cost in Brisbane: What Affects It | Aussie Mate',
     description:
       'What affects the cost of a bond clean in Brisbane, what to ask each cleaner, and how to compare quotes fairly before you book an end of lease clean.',
     h1: 'How much does a bond clean cost in Brisbane?',
@@ -178,7 +178,7 @@ export const GUIDE_PAGES = [
   },
   {
     slug: 'end-of-lease-cleaning-guide-qld',
-    title: 'End of Lease Cleaning Guide Queensland | Bond Refund Tips | Aussie Mate',
+    title: 'End of Lease Cleaning Guide QLD | Aussie Mate',
     description:
       'Moving out of a rental in Queensland? A simple guide to end of lease cleaning, your bond refund and the final inspection, with tips for Brisbane renters.',
     h1: 'End of lease cleaning guide for Queensland renters',
@@ -268,7 +268,7 @@ export const GUIDE_PAGES = [
   },
   {
     slug: 'how-aussie-mate-works',
-    title: 'How Aussie Mate Works | Post a Job and Compare Quotes in Brisbane',
+    title: 'How Aussie Mate Works | Post a Job in Brisbane',
     description:
       'See how Aussie Mate works. Post your cleaning job, compare quotes from local Brisbane cleaners, chat, book and track your job on the website or the mobile app.',
     h1: 'How Aussie Mate works',
@@ -451,9 +451,9 @@ export const GUIDE_PAGES = [
   },
   {
     slug: 'cleaner-verification-process',
-    title: 'Cleaner Verification Process | How Aussie Mate Checks Cleaners',
+    title: 'Cleaner Verification Process | Aussie Mate',
     description:
-      'See how Aussie Mate reviews cleaners. Cleaners upload photo ID, a police check, work rights and training documents, and our team reviews them before they are marked verified.',
+      'See how Aussie Mate reviews cleaners. Cleaners upload photo ID, a police check, work rights and training documents, and our team reviews them.',
     h1: 'Cleaner verification process',
     intro:
       'Choosing someone to clean your home is a trust decision. This page explains the documents Aussie Mate cleaners can upload, how our team reviews them, and what "verified" means on a cleaner profile.',
@@ -541,9 +541,9 @@ export const GUIDE_PAGES = [
   },
   {
     slug: 'customer-safety-and-trust',
-    title: 'Customer Safety and Trust | Hiring a Cleaner Through Aussie Mate',
+    title: 'Customer Safety and Trust | Aussie Mate',
     description:
-      'How to hire a cleaner with confidence in Brisbane. Learn what Aussie Mate does to help, from phone verification and reviewed cleaner documents to in-app chat, ratings and reviews.',
+      'How to hire a cleaner in Brisbane. See what Aussie Mate offers, from phone verification and reviewed cleaner documents to in-app chat, ratings and reviews.',
     h1: 'Customer safety and trust',
     intro:
       'Letting a cleaner into your home is a trust decision. This page explains what Aussie Mate does to help you choose with confidence, and simple steps you can take yourself before you book.',
@@ -633,7 +633,7 @@ export const GUIDE_PAGES = [
   },
   {
     slug: 'commercial-cleaning-cost-brisbane',
-    title: 'How Much Does Commercial Cleaning Cost in Brisbane? What Affects the Price | Aussie Mate',
+    title: 'Commercial Cleaning Cost in Brisbane | Aussie Mate',
     description:
       'What affects the cost of commercial and office cleaning in Brisbane, how to write a scope of work, and how to compare quotes from local cleaners fairly.',
     h1: 'How much does commercial cleaning cost in Brisbane?',
@@ -710,7 +710,7 @@ export const GUIDE_PAGES = [
   },
   {
     slug: 'office-cleaning-cost-brisbane',
-    title: 'How Much Does Office Cleaning Cost in Brisbane? What Affects the Price | Aussie Mate',
+    title: 'Office Cleaning Cost in Brisbane | Aussie Mate',
     description:
       'What affects the cost of office cleaning in Brisbane, what to include in your brief, and how to compare quotes from local office cleaners fairly.',
     h1: 'How much does office cleaning cost in Brisbane?',
