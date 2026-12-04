@@ -12,6 +12,7 @@ export const GUIDE_PAGES = [
     crumb: 'Checklist',
     cta: 'Post your end of lease clean and local Brisbane cleaners will get back to you.',
     moreGuides: [
+      { slug: 'bond-clean-final-inspection-brisbane', label: 'Final inspection after a bond clean: how to prepare' },
       { slug: 'end-of-lease-cleaning-guide-qld', label: 'End of lease cleaning guide for Queensland renters' },
       { slug: 'bond-cleaning-cost-brisbane', label: 'What affects the cost of a bond clean in Brisbane' },
     ],
@@ -112,6 +113,7 @@ export const GUIDE_PAGES = [
     crumb: 'Bond clean cost',
     cta: 'Post your end of lease clean and compare quotes from local Brisbane cleaners.',
     moreGuides: [
+      { slug: 'bond-clean-final-inspection-brisbane', label: 'Final inspection after a bond clean: how to prepare' },
       { slug: 'bond-cleaning-checklist-brisbane', label: 'Bond cleaning checklist for Brisbane renters' },
       { slug: 'end-of-lease-cleaning-guide-qld', label: 'End of lease cleaning guide for Queensland renters' },
       { slug: 'how-aussie-mate-works', label: 'How Aussie Mate works' },
@@ -187,7 +189,10 @@ export const GUIDE_PAGES = [
     updated: '2026-11-25',
     crumb: 'End of lease guide',
     cta: 'Post your end of lease clean and local Brisbane cleaners will get back to you.',
-    moreGuides: [{ slug: 'bond-cleaning-checklist-brisbane', label: 'Room-by-room bond cleaning checklist' }],
+    moreGuides: [
+      { slug: 'bond-cleaning-checklist-brisbane', label: 'Room-by-room bond cleaning checklist' },
+      { slug: 'bond-clean-final-inspection-brisbane', label: 'Final inspection after a bond clean: how to prepare' },
+    ],
     note:
       'This is a general guide, not legal advice. Your tenancy agreement and the Residential Tenancies Authority (rta.qld.gov.au) have the official rules, forms and notice periods for your situation.',
     sections: [
