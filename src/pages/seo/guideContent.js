@@ -784,6 +784,80 @@ export const GUIDE_PAGES = [
     ],
     related: ['office-cleaning-brisbane', 'commercial-cleaning-brisbane'],
   },
+  {
+    slug: 'bond-clean-final-inspection-brisbane',
+    title: 'Bond Clean Final Inspection Brisbane | Aussie Mate',
+    description:
+      'What happens at the final inspection after a bond clean in Brisbane, how to get the property ready, and what to keep for your records.',
+    h1: 'Final inspection after a bond clean: how to prepare in Brisbane',
+    intro:
+      'The final inspection is when your property manager or landlord checks the property before your bond is finalised. This guide covers what to get ready, what to check the day before and what to keep for your records. Need a hand with the clean? Post your end of lease clean on Aussie Mate and compare quotes from local Brisbane cleaners.',
+    updated: '2026-12-03',
+    crumb: 'Final inspection',
+    cta: 'Post your end of lease clean and compare quotes from local Brisbane cleaners.',
+    moreGuides: [
+      { slug: 'bond-cleaning-checklist-brisbane', label: 'Room-by-room bond cleaning checklist' },
+      { slug: 'end-of-lease-cleaning-guide-qld', label: 'End of lease cleaning guide for Queensland renters' },
+      { slug: 'bond-cleaning-cost-brisbane', label: 'What affects the cost of a bond clean in Brisbane' },
+    ],
+    note:
+      'This is a general guide, not legal advice. Your tenancy agreement and your property manager or landlord set the exact requirements. The Residential Tenancies Authority (rta.qld.gov.au) explains the bond refund process in Queensland.',
+    sections: [
+      {
+        title: 'The day before the inspection',
+        items: [
+          'Walk through every room with your property manager\'s cleaning checklist, if they gave you one.',
+          'Check the oven, rangehood filter, bathroom grout and shower screens.',
+          'Check windows, tracks and sliding doors.',
+          'Make sure all your belongings and rubbish are gone, including from the garage, balcony and any storage.',
+          'Check that lights, switches and appliances still work and note anything that was already faulty at move in.',
+        ],
+      },
+      {
+        title: 'What to keep for your records',
+        items: [
+          'Dated photos of each room after cleaning.',
+          'Your starting condition report, if you have a copy.',
+          'The receipt or booking details from your cleaner.',
+          'Messages with your property manager and your cleaner.',
+        ],
+      },
+    ],
+    oftenMissedTitle: 'Spots that are easy to miss before an inspection',
+    oftenMissed: [
+      'Inside the oven, on the racks and the glass door.',
+      'Rangehood filters and the tops of cupboards.',
+      'Window tracks, door tracks and flyscreens.',
+      'Inside the fridge, if it belongs to the property.',
+      'Light fittings, air conditioner filters and skirting boards.',
+    ],
+    timelineTitle: 'A simple plan for the last week',
+    timeline: [
+      'About a week before handover, compare quotes and book your cleaner.',
+      'Finish moving out and remove all your belongings before the clean.',
+      'The day after the clean, do your own walk through and take photos.',
+      'Attend the inspection if you can, and keep any report you are given.',
+    ],
+    faqs: [
+      {
+        q: 'Do I need to be at the final inspection?',
+        a: 'Check your tenancy agreement and ask your property manager. Being there lets you see anything they raise straight away.',
+      },
+      {
+        q: 'What if the property manager finds something missed?',
+        a: 'Ask exactly what they found and take photos. If you used a cleaner, tell them straight away and ask what they can do. Check your cleaner\'s terms before you book.',
+      },
+      {
+        q: 'Should I clean before or after my belongings are out?',
+        a: 'After. The property needs to be empty so every room and surface can be cleaned.',
+      },
+      {
+        q: 'Is carpet cleaning part of the inspection?',
+        a: 'Often it is checked. Look at your tenancy agreement and your property manager\'s checklist to see what is required.',
+      },
+    ],
+    related: ['bond-cleaning-brisbane', 'house-cleaning-brisbane'],
+  },
 ]
 
 export const getGuidePage = (slug) => GUIDE_PAGES.find((p) => p.slug === slug)
