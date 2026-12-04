@@ -786,7 +786,7 @@ export const GUIDE_PAGES = [
   },
   {
     slug: 'bond-clean-final-inspection-brisbane',
-    title: 'Bond Clean Final Inspection in Brisbane: How to Prepare | Aussie Mate',
+    title: 'Bond Clean Final Inspection Brisbane | Aussie Mate',
     description:
       'What happens at the final inspection after a bond clean in Brisbane, how to get the property ready, and what to keep for your records.',
     h1: 'Final inspection after a bond clean: how to prepare in Brisbane',
