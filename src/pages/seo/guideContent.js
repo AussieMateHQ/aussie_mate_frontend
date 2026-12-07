@@ -1013,9 +1013,6 @@ export const GUIDE_PAGES = [
     ],
     related: ['handyman-brisbane', 'gardening-brisbane'],
   },
-]
-
-export const getGuidePage = (slug) => GUIDE_PAGES.find((p) => p.slug === slug)
   {
     slug: 'moving-house-cleaning-checklist-brisbane',
     title: 'Moving House Cleaning Checklist Brisbane | Aussie Mate',
@@ -1094,3 +1091,6 @@ export const getGuidePage = (slug) => GUIDE_PAGES.find((p) => p.slug === slug)
     ],
     related: ['house-cleaning-brisbane', 'removalists-brisbane'],
   },
+]
+
+export const getGuidePage = (slug) => GUIDE_PAGES.find((p) => p.slug === slug)
