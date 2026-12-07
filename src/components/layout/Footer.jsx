@@ -89,6 +89,7 @@ const Footer = () => {
               <li><Link to="/office-cleaning-cost-brisbane" className="hover:text-blue-600 transition-colors">Office cleaning cost</Link></li>
               <li><Link to="/how-to-choose-a-reliable-cleaner-in-brisbane" className="hover:text-blue-600 transition-colors">Choosing a reliable cleaner</Link></li>
               <li><Link to="/hiring-trusted-local-professionals-brisbane" className="hover:text-blue-600 transition-colors">Hiring trusted professionals</Link></li>
+              <li><Link to="/moving-house-cleaning-checklist-brisbane" className="hover:text-blue-600 transition-colors">Moving house checklist</Link></li>
             </ul>
           </div>
         </div>
