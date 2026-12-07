@@ -863,6 +863,156 @@ export const GUIDE_PAGES = [
     ],
     related: ['bond-cleaning-brisbane', 'house-cleaning-brisbane'],
   },
+  {
+    slug: 'how-to-choose-a-reliable-cleaner-in-brisbane',
+    title: 'How to Choose a Reliable Cleaner in Brisbane | Aussie Mate',
+    description:
+      'Tips for choosing a trustworthy cleaner in Brisbane — what to check on a profile, what to ask before you book, and how to compare quotes with confidence.',
+    h1: 'How to choose a reliable cleaner in Brisbane',
+    intro:
+      "Letting someone into your home is a trust decision, not just a price comparison. This guide walks through what to actually look at before you book a cleaner in Brisbane, so you choose with confidence, not just convenience. Ready to start? Post your job on Aussie Mate and compare quotes from local Brisbane cleaners.",
+    updated: '2026-12-07',
+    schemaType: 'WebPage',
+    crumb: 'Choosing a cleaner',
+    crumbParent: { to: '/services', label: 'Services' },
+    cta: 'Post your job and compare quotes from local Brisbane cleaners.',
+    moreGuides: [
+      { slug: 'why-choose-aussie-mate', label: 'Why choose Aussie Mate' },
+      { slug: 'cleaner-verification-process', label: 'Cleaner verification process' },
+      { slug: 'customer-safety-and-trust', label: 'Customer safety and trust' },
+      { slug: 'hiring-trusted-local-professionals-brisbane', label: 'Hiring trusted local professionals in Brisbane' },
+    ],
+    note:
+      'Aussie Mate is a marketplace. The cleaner you choose is responsible for the work, so always check what is included in a quote before you book.',
+    sections: [
+      {
+        title: "What to check on a cleaner's profile",
+        items: [
+          'Whether the cleaner is marked as verified, and what that covers',
+          'Ratings and written reviews from past customers, not just a star average',
+          'How long they have been active on the platform',
+          'The services and areas they list — do they match your job?',
+          "Any photos of past work on their profile",
+        ],
+      },
+      {
+        title: 'Questions worth asking before you book',
+        items: [
+          'What exactly is included in your quote, and what costs extra?',
+          'Do you bring your own equipment and products?',
+          'How many people will come, and how long will the job take?',
+          "What happens if something is missed or I'm not happy with part of the clean?",
+          'Can you confirm the date and time directly in the chat?',
+        ],
+      },
+    ],
+    oftenMissedTitle: 'Red flags to watch for',
+    oftenMissed: [
+      "A quote with no detail — just a number and nothing about what's included",
+      'Reluctance to confirm details in writing (use the in-app chat, not just a phone call)',
+      'No reviews at all, especially for a job on short notice or with valuable belongings nearby',
+      'Pressure to pay a large deposit before any details are agreed',
+    ],
+    timelineTitle: 'Getting the most accurate quotes',
+    timeline: [
+      'Write a clear job description: rooms, size, condition, and any problem areas.',
+      "Add photos if the job has something unusual — heavy stains, a neglected oven, a large garden.",
+      "Post the same details to everyone so you're comparing like with like.",
+      "Don't just take the lowest quote — check what's included first.",
+    ],
+    faqs: [
+      {
+        q: 'Is the cheapest quote always the best one?',
+        a: "Not necessarily. A quote that leaves out the oven, windows or extras can end up costing more once you add them. Compare what's included, not just the number.",
+      },
+      {
+        q: 'How do I know a cleaner is who they say they are?',
+        a: 'Check whether their profile is marked as verified, read their reviews, and use the in-app chat to confirm details before you book — avoid moving the conversation off-platform too early.',
+      },
+      {
+        q: 'What if I have a bad experience?',
+        a: "Tell the cleaner directly first. If that doesn't resolve it, email support@aussiemate.com.au with your job details and keep your chat messages and quote as a record.",
+      },
+      {
+        q: 'Do I need to get more than one quote?',
+        a: "It's worth it. Comparing a few quotes side by side makes it easier to spot what's actually included and whether a price is reasonable for the job.",
+      },
+    ],
+    related: ['house-cleaning-brisbane', 'bond-cleaning-brisbane'],
+  },
+  {
+    slug: 'hiring-trusted-local-professionals-brisbane',
+    title: 'Hiring Trusted Local Professionals in Brisbane | Aussie Mate',
+    description:
+      "A guide to hiring trusted local professionals in Brisbane — cleaners, gardeners, handypeople and removalists — through Aussie Mate's post-a-job marketplace.",
+    h1: 'Hiring trusted local professionals in Brisbane',
+    intro:
+      "Whether it's a cleaner, a gardener, a handyman or a removalist, hiring the right local professional comes down to the same few things: clear details, a fair comparison, and checking who you're dealing with before you book. This guide applies across every service on Aussie Mate. Ready to start? Post your job and compare quotes from local Brisbane professionals.",
+    updated: '2026-12-07',
+    schemaType: 'WebPage',
+    crumb: 'Hiring professionals',
+    crumbParent: { to: '/services', label: 'Services' },
+    cta: 'Post your job and compare quotes from local Brisbane professionals.',
+    moreGuides: [
+      { slug: 'how-to-choose-a-reliable-cleaner-in-brisbane', label: 'How to choose a reliable cleaner in Brisbane' },
+      { slug: 'why-choose-aussie-mate', label: 'Why choose Aussie Mate' },
+      { slug: 'how-aussie-mate-works', label: 'How Aussie Mate works' },
+    ],
+    note:
+      'Aussie Mate is a marketplace. The professional you choose is responsible for the work, so always check what is included in a quote before you book.',
+    sections: [
+      {
+        title: 'One process across every service',
+        items: [
+          'Post your job once with your suburb, the work you need and your preferred date',
+          'Local professionals in that category send you quotes',
+          'Compare profiles, ratings and reviews before deciding',
+          'Chat with your shortlist to confirm details, then book',
+        ],
+      },
+      {
+        title: 'What to look for, whatever the service',
+        items: [
+          "A profile that's marked as verified, and reviews from real past customers",
+          'Clear communication in the chat — do they answer your questions properly?',
+          "A quote that spells out exactly what's included, not just a single number",
+          "Experience with jobs similar to yours (ask if it isn't obvious from their profile)",
+        ],
+      },
+    ],
+    oftenMissedTitle: 'Service-specific things worth checking',
+    oftenMissed: [
+      "Cleaners: what's included (oven, windows, carpet), and whether it's a one-off or ongoing",
+      "Gardeners: whether green waste removal is included, and if they know Brisbane's growing conditions",
+      'Handypeople: whether you or they supply materials, and whether multiple small jobs can be quoted together',
+      'Removalists: access at both addresses (stairs, parking), and whether packing materials are included',
+    ],
+    timelineTitle: 'Why compare more than one quote',
+    timeline: [
+      "The lowest number isn't always the best value once you check what's included.",
+      'Reviews and ratings tell you more about reliability than a quote alone.',
+      'Chatting before you book surfaces things a quote does not — availability, communication style, extra questions.',
+    ],
+    faqs: [
+      {
+        q: 'Do I need a different account for each type of job?',
+        a: 'No. You can post jobs for cleaning, gardening, handyman work or removals from the same Aussie Mate account.',
+      },
+      {
+        q: 'How do I know a professional is legitimate?',
+        a: 'Check whether their profile is marked as verified, read their reviews, and confirm details in the in-app chat before you book.',
+      },
+      {
+        q: 'Can I hire the same professional for more than one type of job?',
+        a: 'That depends on what services they offer — check their profile, or ask them directly in the chat.',
+      },
+      {
+        q: "What if I'm not happy with the work?",
+        a: 'Raise it with the professional directly first. If you need more help, email support@aussiemate.com.au with your job details.',
+      },
+    ],
+    related: ['handyman-brisbane', 'gardening-brisbane'],
+  },
 ]
 
 export const getGuidePage = (slug) => GUIDE_PAGES.find((p) => p.slug === slug)
