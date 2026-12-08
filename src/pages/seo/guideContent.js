@@ -1013,6 +1013,84 @@ export const GUIDE_PAGES = [
     ],
     related: ['handyman-brisbane', 'gardening-brisbane'],
   },
+  {
+    slug: 'moving-house-cleaning-checklist-brisbane',
+    title: 'Moving House Cleaning Checklist Brisbane | Aussie Mate',
+    description:
+      'A simple room-by-room cleaning checklist for moving house in Brisbane — what to clean before you leave and what to check when you arrive.',
+    h1: 'Moving house cleaning checklist for Brisbane',
+    intro:
+      "Moving is already a long list of jobs, and cleaning sits at both ends of it — the place you're leaving and the place you're moving into. This checklist covers both, so nothing gets missed in the rush. Need a hand? Post your move-out or move-in clean on Aussie Mate and compare quotes from local Brisbane cleaners.",
+    updated: '2026-12-07',
+    schemaType: 'WebPage',
+    crumb: 'Moving checklist',
+    crumbParent: { to: '/services', label: 'Services' },
+    cta: 'Post your moving clean and compare quotes from local Brisbane cleaners.',
+    moreGuides: [
+      { slug: 'bond-cleaning-checklist-brisbane', label: 'Bond cleaning checklist for Brisbane renters' },
+      { slug: 'end-of-lease-cleaning-guide-qld', label: 'End of lease cleaning guide for Queensland renters' },
+      { slug: 'hiring-trusted-local-professionals-brisbane', label: 'Hiring trusted local professionals in Brisbane' },
+    ],
+    note:
+      'If you are also finishing a tenancy, check the separate bond cleaning checklist — it covers what agents typically look for at final inspection.',
+    sections: [
+      {
+        title: 'Cleaning the place you are leaving',
+        items: [
+          'Clear every room of belongings and rubbish before cleaning starts',
+          'Wipe down all cupboards, drawers and shelves, inside and out',
+          'Clean kitchen surfaces, the oven, stovetop and rangehood filter',
+          'Clean bathrooms: shower, bath, toilet, vanity and mirrors',
+          'Vacuum or mop all floors, including under furniture once it is moved',
+          'Wipe skirting boards, light switches and door handles',
+          'Check the garage, shed and outdoor areas if they were used for storage',
+        ],
+      },
+      {
+        title: 'Cleaning the place you are moving into',
+        items: [
+          'Clean cupboards and drawers before unpacking anything into them',
+          'Wipe down kitchen and bathroom surfaces before use',
+          'Vacuum or mop floors while rooms are still empty — much quicker without furniture',
+          'Check inside the oven and fridge before you rely on them',
+          'Dust light fittings, blinds and skirting boards',
+        ],
+      },
+    ],
+    oftenMissedTitle: 'Easy to forget on moving day',
+    oftenMissed: [
+      'Behind and under large appliances and furniture once they are moved',
+      'Inside the washing machine, dryer and dishwasher if they are staying with the property',
+      'Air conditioning filters and exhaust fans',
+      'Window tracks, blinds and curtain rails',
+    ],
+    timelineTitle: 'Making moving day cleaning easier',
+    timeline: [
+      'Book your move-out clean for after the last items are removed, not before.',
+      'If possible, book your move-in clean for a day or two before you start unpacking.',
+      'Keep cleaning products and a vacuum aside, separate from the moving boxes.',
+      'Take photos of the empty property once cleaned, useful for both a bond claim and your own records.',
+    ],
+    faqs: [
+      {
+        q: 'Should I clean before or after the furniture is moved out?',
+        a: 'After. Furniture and boxes hide dust, marks and mess that only become visible once the room is empty, so cleaning beforehand means redoing parts of it later.',
+      },
+      {
+        q: 'Do I need a separate clean for the old place and the new place?',
+        a: 'Most people book two separate jobs, since they are usually on different days and sometimes with different cleaners depending on availability and location.',
+      },
+      {
+        q: 'Is a moving house clean the same as a bond clean?',
+        a: 'Not quite. A bond clean is specifically for the end of a tenancy and is checked against an agent inspection. A moving house clean can be lighter if you are not getting a bond back, for example moving between owned properties.',
+      },
+      {
+        q: 'How far in advance should I book a cleaner?',
+        a: 'Moving dates are often tight, so it helps to post the job as soon as your move date is confirmed, especially around the end and start of the month when cleaners are busiest.',
+      },
+    ],
+    related: ['house-cleaning-brisbane', 'removalists-brisbane'],
+  },
 ]
 
 export const getGuidePage = (slug) => GUIDE_PAGES.find((p) => p.slug === slug)
